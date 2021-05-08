@@ -1,4 +1,6 @@
-![Logo](https://i.ibb.co/dMjfvhz/image.png)
+# CodeQualityAssessor
+
+![Logo](https://i.imgur.com/QGYPSGx.png)
 1. [O que é o CodeQualityAssessor e para que serve?](#what)
 2. [O que são Code Smells?](#smells)
 3. [Que métricas são usadas?](#metricas)
@@ -26,24 +28,24 @@ Métricas</th>
 <tbody>
 <tr>
 <td><b><code>NOM_class</code></b></td>
-<td>número de métodos por classe </td>
+<td>Representa o número de métodos por classe, incluindo inner classes. </td>
 </tr>
 <tr>
 <td><b><code>LOC_class</code></b></td>
-<td>número de linhas de código da classe</td>
+<td>Representa o número de linhas de código da classe, desde a declaração da classe ao último bracket, incluindo linhas vazias e comentários.</td>
 </tr>
  <tr>
 <td><b><code>WMC_class</code></b></td>
-<td>complexidade ciclomática da classe 
+<td>Representa a complexidade ciclomática da classe: somatório dos <code>CYCLO_method</code> respetivos a todos os métodos da classe. 
 </td>
 </tr>
  <tr>
 <td><b><code>LOC_method</code></b></td>
-<td>número de linhas de código do método </td>
+<td>Representa o número de linhas de código do método, incluindo linhas vazias e comentários. </td>
 </tr>
  <tr>
 <td><b><code>CYCLO_method</code></b></td>
-<td>complexidade ciclomática do método </td>
+<td>Representa a complexidade ciclomática do método. Considera que cada método começa com complexidade de 1. Aumenta a complexidade por 1 por cada <code>if</code> , <code>for</code>, <code>while</code>, <code>catch</code>, <code>? :</code>, <code>case</code>, <code>continue</code>, <code>&&</code> e <code>||</code> que aparece no código, ignorando comentários.  </td>
 </tr>
 </tbody>
 </table>
