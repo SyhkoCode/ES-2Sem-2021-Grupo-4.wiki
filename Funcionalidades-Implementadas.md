@@ -1,4 +1,3 @@
-##  [Funcionalidades Implementadas](#funcionalidades)
 ### 1) _Extração das métricas de código_.
 Através da GUI, o utilizador pode indicar a pasta de um projeto Java e é gerado um ficheiro Excel com as métricas extraídas do código do respetivo projeto Java. O nome deste ficheiro Excel gerado é igual ao nome da pasta, indicada pelo utilizador, acrescentando o sufixo “_metrics”.
 
