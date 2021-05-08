@@ -33,3 +33,35 @@ No menu _Avaliar Regras_, o utilizador poderá então avaliar a qualidade da det
 
 
 ***
+
+### Exemplos Ilustrativos de ficheiros usados e/ou gerados
+
+* **Ficheiro Excel Teórico** é um ficheiro Excel que deve conter, pelo menos, os campos package (correspondente à identificação do package onde se encontra o método), class (correspondente à identificação da classe onde se encontra o método), method (correspondente ao nome do método), e os respetivos campos dos code smells preenchidos. Portanto, pode por exemplo ser um ficheiro Excel com as métricas extraídas gerado no ponto 1 ao qual o utilizador tenha manualmente acrescentado as colunas dos code smells preenchidas com booleans ou um ficheiro que já tenha obtido ao guardar os resultados da deteção dos code smells baseada nas regras indicadas no menu _Correr Regras_ (Ficheiro Excel da Deteção dos Code Smells).
+
+<img src="https://i.imgur.com/ezfJL91.png" width="591.6" height="415.8"> 
+
+<br>
+<br>
+<br>
+
+* **Ficheiro Excel das Métricas** é o ficheiro Excel gerado (no ponto 1) a partir da extração das métricas sob o projeto Java indicado pelo utilizador.
+ 
+<img src="https://i.imgur.com/z6ePaGj.png" width="591.6" height="415.8"> 
+
+<br>
+<br>
+<br>
+
+* **Ficheiro Excel da Deteção dos Code Smells** é o ficheiro Excel gerado no menu _Correr Regras_ caso o utilizador escolha _Guardar Code Smells_.
+ 
+<img src="https://i.imgur.com/xp5Dcc4.png" width="591.6" height="415.8"> 
+
+<br>
+<br>
+<br>
+
+* **Ficheiro .txt das Regras** é o ficheiro .txt gerado quando o utilizador guarda as regras criadas no menu _Regras_.
+ 
+<img src="https://i.imgur.com/gplgjdP.png"> 
+
+<br>
