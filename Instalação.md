@@ -5,4 +5,4 @@ Para instalar a aplicação, o utilizador pode fazer uma das seguintes maneiras:
 
 *  Construir a imagem do Dockerfile apresentado: `docker build -t codequalityassessor .` 
  Criar o respetivo container: ` docker run --name CodeQualityAssessorAPP -d -it -e DISPLAY=$USERIP codequalityassessor`
-(onde poderá testar o CodeQualityAssessor.jar num ambiente controlado assegurado pelo Docker, fazendo partido de um X11 display server, como por exemplo o [https://sourceforge.net/projects/vcxsrv/](XLauncher) ou Xming).
+(onde poderá testar o CodeQualityAssessor.jar num ambiente controlado assegurado pelo Docker, fazendo partido de um X11 display server, como por exemplo o [XLauncher](https://sourceforge.net/projects/vcxsrv/) ou Xming).
